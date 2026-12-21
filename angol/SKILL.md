@@ -29,7 +29,9 @@ Minden szkript: `python -I -X utf8 <szkript> …`. Szövegíráshoz: `angol/refe
 ## Lépések
 1. **Indulás.** `A/kezdes.py <magyar mappa> [--nev <NÉV>]`. Megkeresi a nyerset, és létrehozza az `_EN` mappát.
 2. **Vágás.** A magyar `vagas.json` be/ki pontjai 1-2 kockával arrébb (így más lesz, mint a magyar, ami külön fiókba megy), abba az irányba,
-   amerre a vágójel megmarad: letakarásnál és rántásnál később, visszafordulásnál korábban. Az utolsó klip a magyar beszéd végéig tartson.
+   amerre a vágójel megmarad: letakarásnál később, rántásnál és visszafordulásnál KORÁBBAN (rántásnál +1 kocka eltünteti
+   az elmosódott kockát, és látható ugrás marad). Kapujelzésnél: „berántás a klip ELŐTT” → `be` 3-5 kockával korábbra;
+   „álló kép” rántásos `ki`-nél → `ki` 3 kockával korábbra. Az utolsó klip a magyar beszéd végéig tartson.
    Ezután `T/vag.py M`; a vágáskapunak rendben kell lennie.
 3. **Szájtérkép.** `A/szajterkep.py M` (pár perc). Snittenként kiírja:
    - a magyar szavakat;
