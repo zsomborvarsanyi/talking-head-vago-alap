@@ -40,7 +40,15 @@ A futó session modelljét nem állítjuk át (`set_session_model` sem). Más mo
    - **Kötegben (orchestrator van):** az orchestrator indítja az új sessiont (`start_session`, `context: "fresh"`, a táblázat
      szerinti `model`), a briefje: „talking-head-vago skill, `<mappa>`, olvasd: ATADAS.md, aztán `allapot.py`. A felhasználó
      szó szerint: „…”.” A régi sessiont archiválja (az új jelent neki).
-   - **Egyedül (nincs orchestrator):** a session `start_session`-kártyát ajánl ugyanezzel a brieffel (a felhasználó egy
-     kattintással indítja; magától a session nem indíthat újat), és nem folytatja a munkát a régi kontextusban.
+   - **Egy videó (nincs orchestrator; 2026-12-22, a felhasználó: „zavarja, hogy 3x kell új sessiont indítani… magától
+     indítsa”):** a felhasználó jóváhagyó üzenetére válaszolva a session MAGA indítja a következő szakaszt: `start_session`,
+     `initiation: "user_asked"` (a jóváhagyás a felhasználó kérése a folytatásra, ez a szabály az ő állandó kérése),
+     `context: "fresh"`, a táblázat szerinti `model`, ugyanazzal a brieffel. A felhasználónak egy sor: „A következő
+     szakasz itt fut tovább: [cím](link)”, és a régi session itt megáll (nem dolgozik tovább a régi kontextusban).
+   - **Ha nem indítható új session** (nincs `start_session` eszköz: parancssor, Codex, Telegram; vagy az app elutasította):
+     ugyanebben a sessionben folytasd, kártya és várakozás nélkül. Az `ATADAS.md` ugyanúgy készül; új session csak akkor,
+     ha a kontextus 250 ezer fölé nőtt, vagy a felhasználó kéri (ilyenkor adj neki egy kész brieft, amit bemásol).
+   - (2026-12-22 előtt itt az állt, hogy egyedül a session csak kártyát ajánl. A következő egyedi videónál ellenőrizd, hogy
+     a magától indítás tényleg kattintás nélkül megy-e; ha az app elutasítja, írd ide az okát.)
 4. Az új session ELSŐ lépése: `ATADAS.md` + `allapot.py <mappa>`, utána a szakasz lépés-referenciái. A régi beszélgetést
    nem keresi vissza.

@@ -33,6 +33,8 @@ Egy `AskUserQuestion`-hívás (max. 4 kérdés), csak ami a kérésből nem der�
 dolgozz; a felhasználót csak a 3 jóváhagyási ponton keresd (1: szövegjavító, 2: látványterv, 3: teljes előnézet).
 **Minden jóváhagyási pont szakaszhatár (2026-12-13):** a jóváhagyásra küldéssel együtt `<mappa>\ATADAS.md`, a jóváhagyás
 után a következő szakasz FRISS sessionben, a szakasz modelljével; menet közbeni modellváltás tilos → `references/szakaszvaltas.md`.
+**Egy videó (nincs orchestrator):** az új sessiont a jóváhagyás után a session MAGA indítja (kattintás nélkül); ha erre
+nincs eszköz (parancssor, Codex, Telegram), ugyanitt folytatja (2026-12-22, `szakaszvaltas.md` 3. pont).
 Ha a mappában van `ATADAS.md`, a munka azzal + `allapot.py <mappa>`-val kezdődik.
 **Köteg (több videó egyszerre, orchestratorral):** kötelező `references/koteg_orchestrator.md` (kapuk: ki lehet orchestrator,
 jóváhagyás beírása, tokenkapuk, kiürítés + brief, befejező brief).
