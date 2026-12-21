@@ -6,12 +6,27 @@ YouTube-ra, Facebookra és más felületekre. Cím: https://postora.zsomborvarsa
 ## Beállítás (egyszer; az ügynök vezeti, a felhasználó kattint)
 1. **Regisztráció.** A felhasználó nyissa meg a címet, válassza a regisztrációt (Sign up), adjon meg e-mailt és jelszót.
    A jelszót ő írja be, te soha ne kérd el.
-2. **Fiókok bekötése.** Bal oldalt az „Add Channel” (Csatorna hozzáadása) gomb, majd platformonként a bejelentkezés a saját
+2. **Meta fejlesztői fiók (Facebookhoz és Instagramhoz kell; TikTokhoz, YouTube-hoz nem).** A Postora Meta-alkalmazása
+   még tesztüzemben van, ezért a gazda csak tesztelőként tudja beengedni, és tesztelő csak fejlesztői fiókkal lehet.
+   Vezesd végig lépésenként (a kattintásokat ő végzi, a felületet a képernyője szerint írd le, mert a Meta néha átrendezi):
+   - Nyissa meg: https://developers.facebook.com, és lépjen be a SAJÁT Facebook-fiókjával (azzal, amelyiken az oldala
+     vagy az Instagramja van).
+   - „Get Started” / „Kezdés”: a regisztráció lépései (a fejlesztői feltételek elfogadása az ő döntése; telefonszám vagy
+     e-mail megerősítése, a kódot ő írja be; a foglalkozásnál bármelyik megfelel, pl. „Developer” vagy „Creator”).
+     Alkalmazást NEM kell létrehoznia.
+   - Ha kész, **írja meg a gazdának** (azon a csatornán, ahol a meghívót kapta): „Kész a Meta fejlesztői fiókom”, és küldje
+     el vele a Facebook-profilja linkjét vagy a pontos Facebook-nevét, hogy a gazda megtalálja és felvegye tesztelőnek.
+   - Amikor a gazda visszaír, hogy felvette: lépjen be újra a https://developers.facebook.com oldalra, és jobb felül az
+     **értesítések** (harang) között, vagy a https://developers.facebook.com/requests oldalon fogadja el a tesztelői
+     meghívót („Accept” / „Elfogadás”). Enélkül a Facebook- és Instagram-bekötés hibát ad.
+   - Amíg a meghívó nem jött meg, a TikTok és a YouTube már beköthető; a Facebookot és az Instagramot hagyd későbbre, és
+     a következő alkalommal kérdezz rá, megjött-e.
+3. **Fiókok bekötése.** Bal oldalt az „Add Channel” (Csatorna hozzáadása) gomb, majd platformonként a bejelentkezés a saját
    fiókjával, és a hozzáférés jóváhagyása. Mondd el neki, hogy a Postora ezzel csak posztolni tud a nevében, a jelszavát
    nem kapja meg. Instagramhoz üzleti vagy alkotói fiók kell (ingyenes átállítás az Instagram beállításaiban).
-3. **API-kulcs.** Jobb felül a beállítások (Settings), a **Public API** fül, és ott a kulcs másolása. Utána nálad:
+4. **API-kulcs.** Jobb felül a beállítások (Settings), a **Public API** fül, és ott a kulcs másolása. Utána nálad:
    `python -I "<skill>/scripts/telepit.py" --kulcs postora_api_key` → ablak, beillesztés, Mentés.
-4. **Próba:** `python -I "<skill>/scripts/postora.py" ellenoriz`, majd `… postora.py fiokok` (a bekötött fiókokat listázza).
+5. **Próba:** `python -I "<skill>/scripts/postora.py" ellenoriz`, majd `… postora.py fiokok` (a bekötött fiókokat listázza).
 
 ## A kész videó posztolása
 1. Írd meg a poszt szövegét a márka szabályai szerint (zárás: a márka CTA-ja). CC BY zenénél a szerző kötelező

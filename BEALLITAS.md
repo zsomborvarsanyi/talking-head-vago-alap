@@ -74,7 +74,8 @@ A végén egy próba-állókép jóváhagyásával zárul. Utána futtasd újra 
 függően további eszköz kellhet (pl. zajszűrő, átirat-ellenőrző modell).
 
 ## 7. Postora (posztolás)
-`references/postora.md`: regisztráció, közösségi fiókok bekötése, API-kulcs, próba. Ha a felhasználó most nem akar
+`references/postora.md`: regisztráció, Meta fejlesztői fiók (Facebookhoz és Instagramhoz: a gazda tesztelőnek veszi
+fel, a meghívót a developers.facebook.com értesítései között kell elfogadni), közösségi fiókok bekötése, API-kulcs, próba. Ha a felhasználó most nem akar
 posztolni, ezt később is meg lehet csinálni; a vágáshoz nem kell.
 
 ## 8. Napi frissítés
