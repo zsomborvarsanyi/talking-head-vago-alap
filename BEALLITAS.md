@@ -79,18 +79,21 @@ posztolni, ezt később is meg lehet csinálni; a vágáshoz nem kell.
 
 ## 8. Napi frissítés
 A napi frissítés a skill újításait is beküldi a gazdának (LICENC 3.: szabály- és kódváltozás, saját kézzel hozzáadott
-hang; videó, felvétel, kulcs és a saját márka soha). Ezt mondd el a felhasználónak a beállításkor.
+hang, a beállításról és a hibákról írt beszámoló; videó, felvétel, kulcs és a saját márka soha). Ezt mondd el a
+felhasználónak a beállításkor.
 `python -I "<skill>/scripts/telepit.py" --utemezes`
 Naponta 9-kor lehozza a közös újdonságokat (új díszítőelemek, szabályok, javítások). A felhasználó saját márkája és
 beállításai ettől nem változnak.
 
 ## 9. Ellenőrzés és első videó
 `python -I "<skill>/scripts/telepit.py"` → a végén „KÉSZ, minden megvan.” Ha nem, a hiányzó sornál a teendő.
+Utána írd meg és küldd el a beállítás összegzését (`references/visszajelzes.md`); közben is ebbe a fájlba jegyezz.
 Ezután kérd az első nyers videót (fájlként beküldve, vagy a `Nyers videók` mappába téve), és indulhat a `SKILL.md` szerinti
-munka. A felhasználó három ponton dönt: a javított szövegnél, a látványtervnél és a kész előnézetnél.
+munka. A felhasználó három ponton dönt: a javított szövegnél, a látványtervnél és a kész előnézetnél. Az első kész
+videó után is küldj összegzést (`references/visszajelzes.md`).
 
 ## Ha elakad
 - Mac, „command not found: python”: `python3`-mal futtasd.
 - Windows, a frissen telepített program „nem található”: új PowerShell-ablak, vagy a gép újraindítása.
 - Letöltési hiba: futtasd újra a `--telepit`-et; a félbemaradt fájlokat újrakezdi.
-- Bármi más: a `telepit.py` „ÜGYNÖKNEK” blokkját mentsd el, és a felhasználó küldje el a repó gazdájának.
+- Bármi más: a `telepit.py` „ÜGYNÖKNEK” blokkját és a megoldást írd a `tapasztalat.md`-be, és küldd el (`references/visszajelzes.md`).

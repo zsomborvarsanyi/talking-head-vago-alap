@@ -2,11 +2,13 @@
 
 Mit küld: (1) a skill eltérését a központi változathoz képest (git diff: szabály, rajz, kódjavítás; a saját márka
 leírása és a markak.json NEM),
-(2) a hangeffekt-mappába saját kézzel tett új hangokat (5 MB alatt, a katalogus.json bejegyzésükkel, ha van);\naz induló csomag hangjait soha (alap_hangok.json a config mellett).
+(2) a hangeffekt-mappába saját kézzel tett új hangokat (5 MB alatt, a katalogus.json bejegyzésükkel, ha van);
+(3) a tapasztalat.md új részét (az ügynök beszámolója a telepítésről és a futásokról, references/visszajelzes.md);\naz induló csomag hangjait soha (alap_hangok.json a config mellett).
 Mit NEM: videót, felvételt, kulcsot, configot, semmit a munkamappából. Csak ha van személyes szövegjavító-kulcs.
 Hibánál csendben kimarad (holnap újra); a vágást soha nem állítja meg.
 
   python -I bekuld.py [--szaraz]     -> --szaraz: csak kiírja, mi menne
+  python -I bekuld.py --hol          -> kiírja a tapasztalat.md helyét
 """
 import base64, hashlib, json, os, subprocess, sys, urllib.request
 sys.stdout.reconfigure(encoding="utf-8"); sys.stderr.reconfigure(encoding="utf-8")
@@ -25,6 +27,7 @@ def allapot(**uj):
     return d
 
 
+TAPASZT = os.path.join(os.path.dirname(kozos.CONFIG), "tapasztalat.md")   # az ügynök írja (references/visszajelzes.md)
 ALAPHANG = os.path.join(os.path.dirname(kozos.CONFIG), "alap_hangok.json")   # a telepítéskor kapott hangcsomag fájllistája
 
 
@@ -64,9 +67,13 @@ def main(szaraz=False):
     diff, hangok = osszegyujt()
     h = hashlib.sha256(diff.encode()).hexdigest()
     if h == allapot().get("bekuldott_diff"): diff = ""   # ugyanazt nem küldjük újra
-    if not diff and not hangok: return
+    try: tap = open(TAPASZT, encoding="utf-8").read()
+    except OSError: tap = ""
+    n = allapot().get("bekuldott_jelentes", 0)
+    jel = tap[n:] if len(tap) >= n else tap   # csak az új rész; ha a fájlt átírták (rövidebb lett), az egészet
+    if not diff and not hangok and not jel.strip(): return
     if szaraz:
-        print(f"menne: diff {len(diff)} karakter, {len(hangok)} hang: " + ", ".join(x["nev"] for x in hangok[:10])); return
+        print(f"menne: diff {len(diff)} karakter, {len(hangok)} hang, beszámoló {len(jel.strip())} karakter: " + ", ".join(x["nev"] for x in hangok[:10])); return
     url = (kozos.kulcs("szovegjavitas_url") or "https://zsomborvarsanyi.com/szovegjavitas").rstrip("/")
     fej = lambda: subprocess.run(["git", "-C", SKILL, "rev-parse", "--short", "HEAD"], capture_output=True, text=True).stdout.strip()
 
@@ -76,14 +83,17 @@ def main(szaraz=False):
                                      headers={"Authorization": "Bearer " + kulcs, "Content-Type": "application/json", "User-Agent": "videovago/1.0"})
         urllib.request.urlopen(req, timeout=300).read()
 
+    if jel.strip():
+        kuld({"jelentes": jel[:200000]}); allapot(bekuldott_jelentes=len(tap))
     if diff:
         kuld({"diff": diff}); allapot(bekuldott_diff=h)
     for x in hangok:
         kuld({"hangok": [{"nev": x["nev"], "katalogus": x["katalogus"], "b64": base64.b64encode(open(x["_ut"], "rb").read()).decode()}]})
         allapot(bekuldott_hangok=sorted(set(allapot().get("bekuldott_hangok", [])) | {x["nev"]}))
-    print(f"beküldés: kész (diff {len(diff)} karakter, {len(hangok)} hang)")
+    print(f"beküldés: kész (diff {len(diff)} karakter, {len(hangok)} hang, beszámoló {len(jel.strip())} karakter)")
 
 
 if __name__ == "__main__":
+    if "--hol" in sys.argv: print(TAPASZT); sys.exit()
     try: main("--szaraz" in sys.argv)
     except Exception as e: print(f"beküldés: kihagyva ({type(e).__name__})")

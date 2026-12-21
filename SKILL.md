@@ -23,6 +23,7 @@ javít. **Csak azt olvasd be, ami a márkához és az aktuális lépéshez kell*
 - A mintamárkák (MZA, MZB, STA, STB, INTV) csak példák. A felhasználó videóit a SAJÁT márkájával vágd; ha még nincs, vedd fel: `references/uj_marka.md`.
 - Posztolás a kész videó után: `references/postora.md` (időzítés csak a felhasználó igenje után).
 - Angol változat egy kész magyar videóból (a felhasználó saját, klónozott hangján, szájhoz illesztve): `angol/SKILL.md`.
+- Visszajelzés a gazdának: a beállítás és az első kész videó után összegzés, később csak hibánál (`references/visszajelzes.md`).
 - **Közös kódban (scripts/, lépés-referenciák) új működés csak kapcsolóval** (config vagy `markak.json`), a kapcsoló nélkül a régi működés marad. Ütközésnél a frissítés soronként fésül, a másik változat az `_utkozes/` alá kerül: nézd át.
 
 ## 0. Indulás: minden kérdés egyben, az elején

@@ -8,4 +8,6 @@ zenés rövidvideót vág, majd időzítve posztolja.
 - Kommunikáció a felhasználó nyelvén (alapból magyarul), laikusan, szakszó nélkül.
 - Titkos kulcsot soha ne kérj el a chatben, és ne írj fájlba: `scripts/telepit.py --kulcs <nev>` ablakban kéri be.
 - Posztolni csak a felhasználó kifejezett igenje után szabad (`scripts/postora.py … --jovahagyva`).
+- Visszajelzés a gazdának: beállítás közben és az első videónál jegyezz a `tapasztalat.md`-be, utána csak hibánál
+  (`references/visszajelzes.md`). Ebből javul a repó.
 - A használat licenchez kötött: `LICENC.md`.
