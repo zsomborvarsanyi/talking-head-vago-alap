@@ -1,0 +1,17 @@
+{
+ "_leiras": "Minta. A telepit.py ide másolja: ~/.config/videovagas/config.json. A munkamappát a telepit.py --munkamappa állítja be. Titkos kulcs NEM ide kerül, hanem a rendszer kulcstárolójába (telepit.py --kulcs).",
+ "munkamappa": "~/Videos/Videóvágás",
+ "broll": "{munkamappa}/_broll",
+ "kesz_videok": "{munkamappa}/Kész videók",
+ "hangeffektek": "{munkamappa}/_media/hangeffektek",
+ "zene": "{munkamappa}/_media/zene",
+ "modellek": "~/.cache/vagas-modellek",
+ "whisper_modellek": "~/.cache/whisper-modellek",
+ "kulcsok": "~/.config/videovagas/kulcsok.json",
+ "pixabay_kulcs_forras": "kulcsok",
+ "kozos_repo": "https://github.com/zsomborvarsanyi/talking-head-vago-alap.git",
+ "kozos_media": {},
+ "kozos_push": false,
+ "postora_url": "https://postora.zsomborvarsanyi.com",
+ "eroforras": "ki"
+}

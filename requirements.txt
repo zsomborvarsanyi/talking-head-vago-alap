@@ -1,0 +1,9 @@
+numpy
+opencv-python-headless
+Pillow
+mediapipe
+onnxruntime
+faster-whisper
+av<19
+huggingface_hub
+keyring

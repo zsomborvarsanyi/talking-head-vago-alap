@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+_mentesek/
+_utkozes/
+szinkron.log
+*.bak_*
+media/
+assets/
+# a felhasználó saját rétege (márkák, saját elemek, hangok) nem a repóba kerül
+sajat/

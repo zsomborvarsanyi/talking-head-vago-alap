@@ -1,0 +1,4 @@
+{
+ "_leiras": "Gyakran félrehallott whisper-tokensorok -> helyes szavak. Minden javítókör után bővül (a felhasználó átírásaiból). A 'hallott' kisbetűs, írásjel nélküli tokensor; a 'helyes' szóközzel tagolt szavak, az írásjelet a javaslat.py az utolsó hallott tokenről átviszi, ha a helyes szóban nincs. A 'beszelo' mező (pl. STA) csak tájékoztató: a szótár közös, minden videóra fut.",
+ "javitasok": []
+}

@@ -1,0 +1,274 @@
+{
+ "_leiras": "Márka-paletták (2026-11-06-án a felhasználó és a a márka saját feliratszabályai alapján megerősítve). Szerepek: kiemeles (kiemelt szó, címkitöltés, díszítés), sotet (körvonal, panel; MZA-nél a „kék”), vilagos, figyelmeztet (negatív címke), krem (dőlt kiemelés), extra (további grafikai színek). karaoke: aktiv = az épp kimondott szó betűszíne; aktiv_hatter = doboz a szó mögött (Dóra); korvonal = a karaoke körvonala. A MZA a felhasználó döntése szerint a mostani színeken marad (a segédlet #61B5C9/#400A0A szinte azonos). MZB = a MZA-szel azonos arany, csak a sötét szín más. Dóra: #166231 a márkaszín (karaoke-doboz), a grafikához a sarakoczka.com színei. felvetel (2026-11-09): mozgo = vizuális vágójelek (képelemzés), statikus = szóhatáros vágás + szerkesztői kihúzás.",
+ "MZA": {
+  "szinek": {
+   "kiemeles": "#70BBCD",
+   "sotet": "#40251B",
+   "vilagos": "#FFFFFF",
+   "figyelmeztet": "#961C24",
+   "krem": "#E2F2F6"
+  },
+  "karaoke": {
+   "aktiv": "#70BBCD",
+   "korvonal": "#000000",
+   "savok": {
+    "also": 0.73
+   },
+   "sav_sorrend": [
+    "also",
+    "kozep_also",
+    "kozep_felso",
+    "felso"
+   ]
+  },
+  "megerositve": true,
+  "felvetel": "mozgo",
+  "olvasasi_kapu": true,
+  "cim_feher": false,
+  "vilagos_letakaras": true,
+  "fej_plato": true,
+  "takaras_csucs": true,
+  "sotet_kez_letakaras": true,
+  "nev": "Minta A (mozgó, kézben tartott felvétel)",
+  "minta": true,
+  "referencia_elemek": true
+ },
+ "MZB": {
+  "szinek": {
+   "kiemeles": "#70BBCD",
+   "sotet": "#4D1F49",
+   "vilagos": "#FFFFFF",
+   "figyelmeztet": "#961C24",
+   "krem": "#E2F2F6"
+  },
+  "karaoke": {
+   "aktiv": "#70BBCD",
+   "korvonal": "#000000"
+  },
+  "megerositve": true,
+  "megjegyzes": "2026-11-07: a felhasználó kérésére a sötét szín az Promó mélyzöldje (#4D1F49), a korábbi #1F1811 helyett.",
+  "felvetel": "mozgo",
+  "olvasasi_kapu": true,
+  "cim_feher": false,
+  "vilagos_letakaras": true,
+  "fej_plato": true,
+  "takaras_csucs": true,
+  "nev": "Minta B (mozgó, második márka)",
+  "minta": true,
+  "referencia_elemek": true
+ },
+ "STA": {
+  "szinek": {
+   "kiemeles": "#51ABC8",
+   "sotet": "#5D9077",
+   "vilagos": "#FFFFFF",
+   "figyelmeztet": "#166231",
+   "krem": "#F5F5F5"
+  },
+  "extra": {
+   "bordo": "#166231",
+   "sotet_rozsa": "#3D6B54",
+   "arany_vilagos": "#62B7D4",
+   "sotetszurke": "#333333"
+  },
+  "karaoke": {
+   "aktiv": "#FFFFFF",
+   "aktiv_hatter": "#166231",
+   "korvonal": "#000000",
+   "max_szo": 3,
+   "sav_sorrend": [
+    "also",
+    "kozep_also",
+    "kozep_felso",
+    "felso"
+   ],
+   "_megjegyzes": "2026-11-07: a STA_2026_10_29 referencia szerint 1-3 szó, egy sor, a kép ~74%-án (also sáv); az arckerülés és a tiltott zónák ugyanúgy élnek."
+  },
+  "megerositve": true,
+  "felvetel": "statikus",
+  "elotag": "STA",
+  "asr_ellenor": true,
+  "_asr_ellenor_megj": "2026-11-23 (STA_26_11_23): automatikus átirat-ellenőrzés Dóra statikus felvételeire (gyors, suttogó újrakezdés egy szóba vonva). Lépések az elokeszit.py után: igazit.py (kényszerített illesztés), asr_ellenor.py (szótagszám + célzott újraátírás large-v3-mal); a javaslat.py a bizonytalan időket sárgára teszi. Más márkán: \"asr_ellenor\": true.",
+  "nev": "Minta C (statikus, állványos)",
+  "minta": true
+ },
+ "STB": {
+  "_forras": "2026-11-09: Minta Bence (üzleti + pszichológiai tartalom). Grafikai színek a a márka weboldala CSS-változóiból (--forest, --walnut, --gold-warm, --cream, --sage); a felirat a felhasználó mintavideója (video_2026-11-09_14-27-18.mp4) alapján mérve.",
+  "szinek": {
+   "kiemeles": "#6BB7C4",
+   "sotet": "#3A1B37",
+   "vilagos": "#FFFFFF",
+   "figyelmeztet": "#C0392B",
+   "krem": "#E8F4F5"
+  },
+  "extra": {
+   "forest_mid": "#4D2449",
+   "sage": "#724A7C",
+   "walnut": "#236B68",
+   "walnut_light": "#308A87",
+   "felirat_sarga": "#2BC4FF"
+  },
+  "karaoke": {
+   "stilus": "blokk",
+   "betu": "Montserrat-VF.ttf",
+   "suly": 700,
+   "meret": 75,
+   "max_szo": 5,
+   "max_sor": 2,
+   "sor_max_szel": 0.6,
+   "kitolt": "#2BC4FF",
+   "korvonal": "#00584C",
+   "korv_px": 0,
+   "kozep_x": 0.5,
+   "savok": {
+    "felso": 0.175
+   },
+   "sav_sorrend": [
+    "felso",
+    "kozep_felso",
+    "kozep_also",
+    "also"
+   ],
+   "cta_kiemeles": "#236B68",
+   "_megjegyzes": "2026-11-09, 2. kör: a felhasználó feliratszerkesztőjének pontos beállításai: Montserrat Bold 90 (1080 szélesen), sormagasság 1,2, középre zárt, AG (nagybetű), kitöltés #2BC4FF, körvonal nincs, háttér nincs, aktív szó = ugyanaz a sárga (nincs kiemelés), árnyék X 8 Y 10 elmosás 0 #3ADFD6 100%. 2 sor, max 5 szó, a fej fölött; a haj felső 25%-ára rálóghat.",
+   "haj_szabad": 0.25,
+   "sor_magassag": 1.2,
+   "arnyek_szin": "#3ADFD6",
+   "arnyek_xy": [
+    7,
+    8
+   ],
+   "arnyek_blur": 0,
+   "_kalibralas": "A szerkesztő 90-es mérete és X8/Y10 árnyéka a kész videón 1080 szélességre számolva ~0,83-szeres: 75 px betű, 7/8 px árnyék (a mintavideó 'TEGNAP VOLT.' sorának szélességéből mérve, 2026-11-09).",
+   "belepes": "nincs"
+  },
+  "megerositve": true,
+  "diszites": {
+   "suruseg_percenkent": 2.0,
+   "suruseg_max": true,
+   "_suruseg_megj": "2026-11-09 (STB_26_11_11, a felhasználó): percenként MAXIMUM 2 vizuális elem, visszafogottan: nincs keret/frame break/hátralépés, rövid rajzok a fej fölött; a 4 ugrásvágás-zoom maradhat",
+   "ures_snit_s": 7.0,
+   "zoom_tavolsag": 4,
+   "_megjegyzes": "2026-11-09: a felhasználó: STB-nél ritkább díszítés, kb. fele annyi helyen (a STB_proba 9 kiemelés / 66 s helyett ~4-5 / perc), és a zoom is ritkább (minden 4. szakasz helyett minden 2.).",
+   "levego_szajhang": true
+  },
+  "felvetel": "statikus",
+  "nev": "Minta D (statikus, visszafogott díszítés)",
+  "minta": true
+ },
+ "INTV": {
+  "_forras": "2026-11-18: Minta E (MINTA Team Kft., mobilházak, Minta város). Színek az MintaELogo.mp4-ből: arany #2285BB, éjkék háttér #1C150F, piros plusz-jel. Folyamat = MZA (mozgó, vizuális vágójelek, hook-cím, ugyanazok az átmenetek); eltérés: videónként max. 2 díszítőgrafika, nincs 20 s-os referencia-elem szabály, nincs B-roll, zárás a műsorvezető kimondott CTA-ja.",
+  "szinek": {
+   "kiemeles": "#2285BB",
+   "sotet": "#1C150F",
+   "vilagos": "#FFFFFF",
+   "figyelmeztet": "#E70001",
+   "krem": "#E2F2F6"
+  },
+  "karaoke": {
+   "aktiv": "#2285BB",
+   "korvonal": "#000000"
+  },
+  "megerositve": false,
+  "felvetel": "mozgo",
+  "kesz_mappa": "INTV",
+  "nevsema": "INTV_{EE}_{HH}_{NN}",
+  "_nevsema_megj": "NN = a videó sorszáma a hónapon belül (nem a kirakás napja): INTV_26_11_01 = 2026 november első videója.",
+  "broll": false,
+  "diszites": {
+   "max_videonkent": 2,
+   "ures_snit_s": 30.0,
+   "zoom_tavolsag": 2,
+   "_megjegyzes": "2026-11-18, a felhasználó: visszafogott díszítés, videónként MAXIMUM 2 grafika; ráközelítés és hangeffektek a MZA szerint maradnak."
+  },
+  "hang_klipenkent": {
+   "kiegyenlit": true,
+   "zajszures": "deepfilter",
+   "zaj_snr_db": 32,
+   "zaj_nr": 14,
+   "_megjegyzes": "2026-11-18, a felhasználó: sokszor kint forgatnak -> klipenként azonos beszédhangerő (a klipek medián beszédszintjére, max ±10 dB), és a zajos (SNR < 32 dB) klipeken automatikus zajszűrés (afftdn). vag.py. 2026-11-18, 2. kör: az afftdn bent víz alatti hangot adott (visszhangot nézett zajnak) -> DeepFilterNet, erős (atten 100), minden klipen; a felhasználó választotta 4 minta közül.",
+   "df_atten": 100
+  },
+  "olvasasi_kapu": true,
+  "cim_feher": false,
+  "vilagos_letakaras": true,
+  "fej_plato": true,
+  "takaras_csucs": true,
+  "nev": "Minta E (interjú, kérdés-válasz)",
+  "minta": true
+ },
+ "_alap": {
+  "cim_elott_elso_szo": true,
+  "hangarany": {
+   "_megj": "2026-11-23 (STA_26_11_23, a felhasználó: a zene és az effektek túl hangosak, a pipálós ding 'lerobbantja az agyat', a halk effektek viszont eltűnnének). Iparági ökölszabály (rövidvideó): zene a beszéd alatt 18-25 dB-lel, effektek 12-18 dB-lel. hang.py: a beszéd -16 LUFS; a zene integrált hangossága beszed - zene_alatt; minden effekt FÁJLONKÉNT mérve (pillanatnyi, 400 ms-os csúcshangosság) beszed - effekt_alatt szintre, az elem saját dB-je csak ±effekt_eltérés hangsúly. Márka felülírhatja: <márka>.hangarany.",
+   "zene_alatt": 22.5,
+   "effekt_alatt": 16.0,
+   "effekt_elteres": 3.0,
+   "elem_ref_db": -16.0
+  },
+  "jel_szovegkozel": {
+   "_megj": "2026-11-26 (INTV_26_11_10, a felhasználó): vágásjel csak a szöveg végétől max. 'vege' s-ig / az eleje előtt max. 'eleje' s-ig számít, klipváltáson túl soha; különben szóhatár. vagasterv.py",
+   "vege": 0.6,
+   "eleje": 0.8
+  },
+  "igazit": true,
+  "_igazit_megj": "2026-11-26 (INTV_26_11_09): az elokeszit.py a whisper után kényszerített illesztést futtat (igazit.py, wav2vec2-hu, ~0,35× valós idő), pontos szóhatárok a vágáshoz, felirathoz, díszítéshez. Márkánként \"igazit\": false kikapcsolja. Az asr_ellenor (lassú, large-v3) külön kapcsoló, csak STA.",
+  "felirat_vagasig": true,
+  "kockapontos_vagas": true,
+  "_kockapontos_vagas_megj": "2026-11-26 (INTV_26_11_11): vag.py kockaszám alapú képvágás (a régi időalapú trim tört be-nél ±1 kockát ugrott). false = régi működés.",
+  "hang_utoerosites": true,
+  "vagaszona_auto": true,
+  "ujrakezdes_javit": true,
+  "lefedes_potol": true,
+  "_lefedes_potol_megj": "2026-12-05 (MZB_26_12_07): elokeszit.py → lefedes_potol.py: a >= 0,5 s-os, szó nélküli hangos szakaszt (gyors újrakezdés fejfordítás után) prompt nélkül átírja, beszúrja (potolt: true), lefedes.md; a kihúzás az ELŐZŐ felmondásra kerüljön.",
+  "nagy_effekt_egyszer": true,
+  "nagy_effektek": [
+   "boom",
+   "braam",
+   "downlifter",
+   "glitch",
+   "impact",
+   "record_scratch",
+   "reverse_cymbal",
+   "rewind",
+   "riser",
+   "suspense_hit",
+   "tape_stop",
+   "level_up",
+   "buzzer",
+   "siker",
+   "helyes_valasz",
+   "szamlalo_kattogas",
+   "csilingeles",
+   "csillogas",
+   "shimmer",
+   "varazspalca",
+   "papir_gyures",
+   "papir_tepes",
+   "irogep_csengo",
+   "boing",
+   "cintanyer_rimshot",
+   "csuszo_sip",
+   "dobpergés",
+   "dobpergés_crash",
+   "dobpergés_reveal",
+   "fanfar",
+   "nevetes",
+   "ta_da",
+   "taps",
+   "ujjongas",
+   "tucsok",
+   "penztargep",
+   "penztargep_kar",
+   "penzszamolo",
+   "ermek",
+   "gong"
+  ],
+  "_nagy_effektek_megj": "2026-11-26 (INTV_26_11_11, a felhasználó): a KICSI effektek (suhanás/whoosh, swipe, pop, ding/ping, beep, kattintás, tap, értesítés, gépelés, ceruza…) ismétlődhetnek; a NAGY, jellegzetes effektek (ez a lista: pénztárgép, impact, boom, riser…) egy videóban csak EGYSZER szólhatnak (a csoport bármely változata), a felirat.py a második előfordulást kiveszi.",
+  "latvanyterv_kapu": true,
+  "nagy_effekt_kapu": true
+ },
+ "_sajat_markak": {
+  "megj": "a saját márkák ez alá kerülnek (uj_marka.py); a fenti mintákat a frissítés hozza"
+ }
+}

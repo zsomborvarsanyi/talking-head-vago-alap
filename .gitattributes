@@ -1,0 +1,15 @@
+# Hozzáfűzős katalógusok: két gép bejegyzései soronként összeadódnak (nincs ütközés)
+references/elem_katalogus.md merge=union
+references/buktatok/*.md merge=union
+references/marka/*_kartyak.md merge=union
+media/hangeffektek/KATALOGUS.md merge=union
+media/zene/ZENEK_OPENVERSE.md merge=union
+*.wav binary
+*.mp3 binary
+*.png binary
+*.ttf binary
+# Sorvég (2026-11-29): a két gép CRLF/LF eltérése miatt a merge=union a teljes fájlt duplázta → a tárolóban mindig LF
+*.md text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
